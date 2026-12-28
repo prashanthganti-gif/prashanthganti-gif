@@ -1,0 +1,12 @@
+{
+  "name": "prashanth-developer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time Node.js applications and integration tests",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start:chat": "node projects/live-chat/server.js",
+    "start:monitor": "node projects/system-pulse/server.js",
+    "test": "node --test tests/integration.test.js"
+  }
+}
