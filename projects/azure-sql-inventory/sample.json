@@ -1,0 +1,15 @@
+[
+  {
+    "server": {"name": "demo-sql-private", "resourceGroup": "rg-demo", "location": "centralindia", "publicNetworkAccess": "Disabled"},
+    "databases": [
+      {"name": "master"},
+      {"name": "inventory-demo", "location": "centralindia", "status": "Online", "sku": {"name": "GP_Gen5", "tier": "GeneralPurpose", "capacity": 2}, "maxSizeBytes": 34359738368}
+    ]
+  },
+  {
+    "server": {"name": "demo-sql-review", "resourceGroup": "rg-demo", "location": "centralindia", "publicNetworkAccess": "Enabled"},
+    "databases": [
+      {"name": "operations-demo", "status": "Online", "sku": {"name": "S0", "tier": "Standard", "capacity": 10}, "maxSizeBytes": 268435456000}
+    ]
+  }
+]
