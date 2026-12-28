@@ -24,7 +24,7 @@ const interval = setInterval(()=>{
   for (const res of clients) res.write('data: '+JSON.stringify(current)+'\n\n');
 },1000);
 interval.unref();
-http.createServer((req,res)=>{
+const server = http.createServer((req,res)=>{
   const path = new URL(req.url,'http://localhost').pathname;
   if(req.method==='GET' && path==='/'){
     res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(page);
@@ -38,4 +38,5 @@ http.createServer((req,res)=>{
     res.on('close',()=>clients.delete(res));return;
   }
   res.writeHead(404);res.end('Not found');
-}).listen(Number(process.env.PORT||3001),process.env.HOST||'127.0.0.1',()=>console.log('System Pulse: http://127.0.0.1:'+(process.env.PORT||3001)));
+});
+server.listen(Number(process.env.PORT||3001),process.env.HOST||'127.0.0.1',()=>console.log('System Pulse: http://127.0.0.1:'+server.address().port));
