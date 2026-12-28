@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Prashanth 👋
 
-<!--
-**prashanthganti-gif/prashanthganti-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Exploring AI, automation & software development
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm interested in learning new technologies, experimenting with ideas, and building useful tools that make everyday tasks easier.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm exploring
+
+- **Artificial intelligence** — AI-powered tools and creative workflows
+- **Automation** — simplifying repetitive tasks and connecting applications
+- **Software development** — learning Java, JavaScript and Node.js
+- **Open source** — discovering projects, contributing and learning from the community
+
+## 🛠️ My learning toolkit
+
+`Java` · `JavaScript` · `Node.js` · `Git` · `GitHub`
+
+## 📂 Projects
+
+This is where I'll share my experiments, learning projects and practical tools as I build them.
+
+[Explore my repositories](https://github.com/prashanthganti-gif?tab=repositories)
+
+---
+
+Thanks for visiting my profile!
