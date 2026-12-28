@@ -17,7 +17,12 @@ Welcome to my GitHub! I'm interested in learning new technologies, experimenting
 
 ## 📂 Projects
 
-This is where I'll share my experiments, learning projects and practical tools as I build them.
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [Relay — Real-time Chat](https://github.com/prashanthganti-gif/prashanthganti-gif/tree/main/projects/live-chat) | Instant messages, live presence and automatic reconnection | Node.js, JavaScript, SSE |
+| [System Pulse — Live Monitoring Dashboard](https://github.com/prashanthganti-gif/prashanthganti-gif/tree/main/projects/system-pulse) | Streams CPU, memory and uptime readings with a live chart | Node.js, Canvas, SSE |
+
+Both are runnable local demo projects with source code, setup instructions and tested live-streaming endpoints. No API keys or external dependencies are needed.
 
 [Explore my repositories](https://github.com/prashanthganti-gif?tab=repositories)
 
