@@ -1,0 +1,5 @@
+server,database,recovery_model,last_full_utc,last_log_utc
+demo-sql-01,Sales,FULL,2026-01-15T03:00:00Z,2026-01-15T11:45:00Z
+demo-sql-01,Reporting,SIMPLE,2026-01-12T03:00:00Z,
+demo-sql-02,Operations,FULL,,2026-01-15T08:00:00Z
+demo-sql-02,Review,BULK_LOGGED,2026-01-16T03:00:00Z,not-a-date
