@@ -48,4 +48,4 @@ const server = http.createServer(async (req, res) => {
 const ping = setInterval(() => { for (const res of clients) res.write(': heartbeat\n\n'); }, 15000);
 ping.unref();
 const port = Number(process.env.PORT || 3000);
-server.listen(port, process.env.HOST || '127.0.0.1', () => console.log('Live Chat: http://127.0.0.1:' + port));
+server.listen(port, process.env.HOST || '127.0.0.1', () => console.log('Live Chat: http://127.0.0.1:' + server.address().port));
